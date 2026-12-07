@@ -2,14 +2,15 @@
 Faço umas peripécias aí pelo discord, sites entre outros projetos kk
 
 ### 😎 Meus projetos
-[Meu projetos](https://github.com/spruceewood/myprojects) - Todos meus projetos ue kk<br>
-[Foooly](https://github.com/spruceewood/FooolyBot) - Meu bot do discord<br>
+[📁 Meu projetos](https://github.com/spruceewood/myprojects) - Todos meus projetos ue kk<br>
+[🅰️ Foooly](https://github.com/spruceewood/fooolyapp) - Meu app de música<br>
+[🌐 Foooly](https://foooly.com) - Site de músicas<br>
+
 <!--[Kookin Source](https://github.com/spruce/kookin-source) - Source Code do meu site de filmes-->
 
 ### 📌 Meus sites
-[Meu site pessoal](https://eu.kknifu.com) - Meu site pessoal ue kk<br>
+[Meu site pessoal](https://spruceewood.com) - Meu site pessoal ue kk<br>
 <!--[AppMarket](https://appmarket.net.br) - Site para baixar aplicativos e jogos<br>-->
-[Foooly](https://foooly.com) - Site de músicas
 
 ### ⭐ Linguagens que sei mexer
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,react)](#)
